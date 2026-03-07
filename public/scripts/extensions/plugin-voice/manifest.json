@@ -1,0 +1,9 @@
+{
+    "display_name": "Plugin Voice Relay",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "Yalums",
+    "version": "1.0.0"
+}
