@@ -1,0 +1,7 @@
+{
+  "name": "plugin-voice",
+  "version": "1.0.0",
+  "description": "Relays SillyTavern AI responses to plugin-voice via WebSocket",
+  "main": "index.js",
+  "type": "module"
+}

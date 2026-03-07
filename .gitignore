@@ -46,7 +46,8 @@ access.log
 /cache/
 public/css/user.css
 public/error/
-/plugins/
+/plugins/*
+!/plugins/plugin-voice/
 /data
 /default/scaffold
 public/scripts/extensions/third-party
