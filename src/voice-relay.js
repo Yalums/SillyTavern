@@ -1,7 +1,7 @@
 import { WebSocketServer, WebSocket } from 'ws';
 import express from 'express';
 
-const PORT = 9527;
+const PORT = 9528;
 const clients = new Set();
 let wss = null;
 
