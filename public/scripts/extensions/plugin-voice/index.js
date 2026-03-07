@@ -19,7 +19,7 @@ eventSource.on(event_types.GENERATION_ENDED, async () => {
         const text = last.mes;
         if (!text) return;
 
-        const response = await fetch('/api/plugins/plugin-voice/relay', {
+        const response = await fetch('/api/voice-relay/relay', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ text }),
